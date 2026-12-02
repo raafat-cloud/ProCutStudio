@@ -1,5 +1,5 @@
 {
-  "version": "2.2.0",
-  "url": "https://github.com/raafat-cloud/ProCutStudio/releases/download/v2.2.0/ProCutStudio_Setup_v2.2.0.exe",
-  "notes": "إضافة التحريك المباشر بالماوس على الشاشة، ونظام الإطارات المفتاحية (Keyframes)، ومساحات العمل التفاعلية، وحفظ المشاريع بصيغة .procut."
+  "version": "3.0.0",
+  "url": "https://github.com/raafat-cloud/ProCutStudio/releases/download/v3.0.0/ProCutStudio_Setup_v3.0.0.exe",
+  "notes": "تحديث واجهة الاستوديو الاحترافية (Obsidian UI)، وإضافة 15 حركة انتقال سينمائية متقدمة، وتحسين أداء الذكاء الاصطناعي ومعالجة الفيديو."
 }
